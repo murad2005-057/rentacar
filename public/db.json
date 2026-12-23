@@ -1,0 +1,1204 @@
+{
+  "cars": [
+    {
+      "id": "default-01",
+      "brand": "Hyundai",
+      "model": "Accent",
+      "year": 2021,
+      "category": "economy",
+      "pricePerDay": 45,
+      "status": "available",
+      "transmission": "Manual",
+      "fuelType": "Hybrid",
+      "seats": 5,
+      "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=88",
+      "ownerId": "default",
+      "title": {
+        "az": "Hyundai Accent",
+        "tr": "Hyundai Accent",
+        "en": "Hyundai Accent"
+      },
+      "description": {
+        "az": "Hyundai Accent rahat, etibarl? v? bax?ml? avtomobildir. ??h?r gedi?l?ri v? b?lg?l?r? s?f?rl?r ???n uy?un se?imdir.",
+        "tr": "Hyundai Accent, konforlu, g?venilir ve bak?ml? bir ara?t?r. ?ehir i?i yolculuklar ve ?ehir d??? geziler i?in ideal bir se?imdir.",
+        "en": "Hyundai Accent is a comfortable, dependable, well-maintained car. A practical choice for city drives and trips beyond town."
+      }
+    },
+    {
+      "id": "default-02",
+      "brand": "Kia",
+      "model": "Rio",
+      "year": 2022,
+      "category": "economy",
+      "pricePerDay": 50,
+      "status": "available",
+      "transmission": "Automatic",
+      "fuelType": "Gasoline",
+      "seats": 5,
+      "image": "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=1400&q=88",
+      "ownerId": "default",
+      "title": {
+        "az": "Kia Rio",
+        "tr": "Kia Rio",
+        "en": "Kia Rio"
+      },
+      "description": {
+        "az": "Kia Rio rahat, etibarl? v? bax?ml? avtomobildir. ??h?r gedi?l?ri v? b?lg?l?r? s?f?rl?r ???n uy?un se?imdir.",
+        "tr": "Kia Rio, konforlu, g?venilir ve bak?ml? bir ara?t?r. ?ehir i?i yolculuklar ve ?ehir d??? geziler i?in ideal bir se?imdir.",
+        "en": "Kia Rio is a comfortable, dependable, well-maintained car. A practical choice for city drives and trips beyond town."
+      }
+    },
+    {
+      "id": "default-03",
+      "brand": "Toyota",
+      "model": "Prius",
+      "year": 2023,
+      "category": "economy",
+      "pricePerDay": 55,
+      "status": "available",
+      "transmission": "Automatic",
+      "fuelType": "Gasoline",
+      "seats": 5,
+      "image": "https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=1400&q=88",
+      "ownerId": "default",
+      "title": {
+        "az": "Toyota Prius",
+        "tr": "Toyota Prius",
+        "en": "Toyota Prius"
+      },
+      "description": {
+        "az": "Toyota Prius rahat, etibarl? v? bax?ml? avtomobildir. ??h?r gedi?l?ri v? b?lg?l?r? s?f?rl?r ???n uy?un se?imdir.",
+        "tr": "Toyota Prius, konforlu, g?venilir ve bak?ml? bir ara?t?r. ?ehir i?i yolculuklar ve ?ehir d??? geziler i?in ideal bir se?imdir.",
+        "en": "Toyota Prius is a comfortable, dependable, well-maintained car. A practical choice for city drives and trips beyond town."
+      }
+    },
+    {
+      "id": "default-04",
+      "brand": "Renault",
+      "model": "Logan",
+      "year": 2024,
+      "category": "economy",
+      "pricePerDay": 60,
+      "status": "available",
+      "transmission": "Automatic",
+      "fuelType": "Gasoline",
+      "seats": 5,
+      "image": "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=1400&q=88",
+      "ownerId": "default",
+      "title": {
+        "az": "Renault Logan",
+        "tr": "Renault Logan",
+        "en": "Renault Logan"
+      },
+      "description": {
+        "az": "Renault Logan rahat, etibarl? v? bax?ml? avtomobildir. ??h?r gedi?l?ri v? b?lg?l?r? s?f?rl?r ???n uy?un se?imdir.",
+        "tr": "Renault Logan, konforlu, g?venilir ve bak?ml? bir ara?t?r. ?ehir i?i yolculuklar ve ?ehir d??? geziler i?in ideal bir se?imdir.",
+        "en": "Renault Logan is a comfortable, dependable, well-maintained car. A practical choice for city drives and trips beyond town."
+      }
+    },
+    {
+      "id": "default-05",
+      "brand": "Chevrolet",
+      "model": "Cobalt",
+      "year": 2025,
+      "category": "economy",
+      "pricePerDay": 65,
+      "status": "available",
+      "transmission": "Automatic",
+      "fuelType": "Gasoline",
+      "seats": 5,
+      "image": "https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=1400&q=88",
+      "ownerId": "default",
+      "title": {
+        "az": "Chevrolet Cobalt",
+        "tr": "Chevrolet Cobalt",
+        "en": "Chevrolet Cobalt"
+      },
+      "description": {
+        "az": "Chevrolet Cobalt rahat, etibarl? v? bax?ml? avtomobildir. ??h?r gedi?l?ri v? b?lg?l?r? s?f?rl?r ???n uy?un se?imdir.",
+        "tr": "Chevrolet Cobalt, konforlu, g?venilir ve bak?ml? bir ara?t?r. ?ehir i?i yolculuklar ve ?ehir d??? geziler i?in ideal bir se?imdir.",
+        "en": "Chevrolet Cobalt is a comfortable, dependable, well-maintained car. A practical choice for city drives and trips beyond town."
+      }
+    },
+    {
+      "id": "default-06",
+      "brand": "Hyundai",
+      "model": "i20",
+      "year": 2021,
+      "category": "economy",
+      "pricePerDay": 45,
+      "status": "rented",
+      "transmission": "Manual",
+      "fuelType": "Gasoline",
+      "seats": 5,
+      "image": "https://images.unsplash.com/photo-1560958089-b8a1929cea89?auto=format&fit=crop&w=1400&q=88",
+      "ownerId": "default",
+      "title": {
+        "az": "Hyundai i20",
+        "tr": "Hyundai i20",
+        "en": "Hyundai i20"
+      },
+      "description": {
+        "az": "Hyundai i20 rahat, etibarl? v? bax?ml? avtomobildir. ??h?r gedi?l?ri v? b?lg?l?r? s?f?rl?r ???n uy?un se?imdir.",
+        "tr": "Hyundai i20, konforlu, g?venilir ve bak?ml? bir ara?t?r. ?ehir i?i yolculuklar ve ?ehir d??? geziler i?in ideal bir se?imdir.",
+        "en": "Hyundai i20 is a comfortable, dependable, well-maintained car. A practical choice for city drives and trips beyond town."
+      }
+    },
+    {
+      "id": "default-07",
+      "brand": "Kia",
+      "model": "Picanto",
+      "year": 2022,
+      "category": "economy",
+      "pricePerDay": 50,
+      "status": "available",
+      "transmission": "Automatic",
+      "fuelType": "Gasoline",
+      "seats": 5,
+      "image": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=1400&q=88",
+      "ownerId": "default",
+      "title": {
+        "az": "Kia Picanto",
+        "tr": "Kia Picanto",
+        "en": "Kia Picanto"
+      },
+      "description": {
+        "az": "Kia Picanto rahat, etibarl? v? bax?ml? avtomobildir. ??h?r gedi?l?ri v? b?lg?l?r? s?f?rl?r ???n uy?un se?imdir.",
+        "tr": "Kia Picanto, konforlu, g?venilir ve bak?ml? bir ara?t?r. ?ehir i?i yolculuklar ve ?ehir d??? geziler i?in ideal bir se?imdir.",
+        "en": "Kia Picanto is a comfortable, dependable, well-maintained car. A practical choice for city drives and trips beyond town."
+      }
+    },
+    {
+      "id": "default-08",
+      "brand": "Toyota",
+      "model": "Aqua",
+      "year": 2023,
+      "category": "economy",
+      "pricePerDay": 55,
+      "status": "available",
+      "transmission": "Automatic",
+      "fuelType": "Hybrid",
+      "seats": 5,
+      "image": "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=88",
+      "ownerId": "default",
+      "title": {
+        "az": "Toyota Aqua",
+        "tr": "Toyota Aqua",
+        "en": "Toyota Aqua"
+      },
+      "description": {
+        "az": "Toyota Aqua rahat, etibarl? v? bax?ml? avtomobildir. ??h?r gedi?l?ri v? b?lg?l?r? s?f?rl?r ???n uy?un se?imdir.",
+        "tr": "Toyota Aqua, konforlu, g?venilir ve bak?ml? bir ara?t?r. ?ehir i?i yolculuklar ve ?ehir d??? geziler i?in ideal bir se?imdir.",
+        "en": "Toyota Aqua is a comfortable, dependable, well-maintained car. A practical choice for city drives and trips beyond town."
+      }
+    },
+    {
+      "id": "default-09",
+      "brand": "Chevrolet",
+      "model": "Aveo",
+      "year": 2024,
+      "category": "economy",
+      "pricePerDay": 60,
+      "status": "available",
+      "transmission": "Automatic",
+      "fuelType": "Gasoline",
+      "seats": 5,
+      "image": "https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=1400&q=88",
+      "ownerId": "default",
+      "title": {
+        "az": "Chevrolet Aveo",
+        "tr": "Chevrolet Aveo",
+        "en": "Chevrolet Aveo"
+      },
+      "description": {
+        "az": "Chevrolet Aveo rahat, etibarl? v? bax?ml? avtomobildir. ??h?r gedi?l?ri v? b?lg?l?r? s?f?rl?r ???n uy?un se?imdir.",
+        "tr": "Chevrolet Aveo, konforlu, g?venilir ve bak?ml? bir ara?t?r. ?ehir i?i yolculuklar ve ?ehir d??? geziler i?in ideal bir se?imdir.",
+        "en": "Chevrolet Aveo is a comfortable, dependable, well-maintained car. A practical choice for city drives and trips beyond town."
+      }
+    },
+    {
+      "id": "default-10",
+      "brand": "Nissan",
+      "model": "Note",
+      "year": 2025,
+      "category": "economy",
+      "pricePerDay": 65,
+      "status": "available",
+      "transmission": "Automatic",
+      "fuelType": "Gasoline",
+      "seats": 5,
+      "image": "https://images.unsplash.com/photo-1489824904134-891ab64532f1?auto=format&fit=crop&w=1400&q=88",
+      "ownerId": "default",
+      "title": {
+        "az": "Nissan Note",
+        "tr": "Nissan Note",
+        "en": "Nissan Note"
+      },
+      "description": {
+        "az": "Nissan Note rahat, etibarl? v? bax?ml? avtomobildir. ??h?r gedi?l?ri v? b?lg?l?r? s?f?rl?r ???n uy?un se?imdir.",
+        "tr": "Nissan Note, konforlu, g?venilir ve bak?ml? bir ara?t?r. ?ehir i?i yolculuklar ve ?ehir d??? geziler i?in ideal bir se?imdir.",
+        "en": "Nissan Note is a comfortable, dependable, well-maintained car. A practical choice for city drives and trips beyond town."
+      }
+    },
+    {
+      "id": "default-11",
+      "brand": "Daewoo",
+      "model": "Gentra",
+      "year": 2021,
+      "category": "economy",
+      "pricePerDay": 45,
+      "status": "available",
+      "transmission": "Manual",
+      "fuelType": "Gasoline",
+      "seats": 5,
+      "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=88",
+      "ownerId": "default",
+      "title": {
+        "az": "Daewoo Gentra",
+        "tr": "Daewoo Gentra",
+        "en": "Daewoo Gentra"
+      },
+      "description": {
+        "az": "Daewoo Gentra rahat, etibarl? v? bax?ml? avtomobildir. ??h?r gedi?l?ri v? b?lg?l?r? s?f?rl?r ???n uy?un se?imdir.",
+        "tr": "Daewoo Gentra, konforlu, g?venilir ve bak?ml? bir ara?t?r. ?ehir i?i yolculuklar ve ?ehir d??? geziler i?in ideal bir se?imdir.",
+        "en": "Daewoo Gentra is a comfortable, dependable, well-maintained car. A practical choice for city drives and trips beyond town."
+      }
+    },
+    {
+      "id": "default-12",
+      "brand": "Skoda",
+      "model": "Fabia",
+      "year": 2022,
+      "category": "economy",
+      "pricePerDay": 50,
+      "status": "available",
+      "transmission": "Automatic",
+      "fuelType": "Gasoline",
+      "seats": 5,
+      "image": "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=1400&q=88",
+      "ownerId": "default",
+      "title": {
+        "az": "Skoda Fabia",
+        "tr": "Skoda Fabia",
+        "en": "Skoda Fabia"
+      },
+      "description": {
+        "az": "Skoda Fabia rahat, etibarl? v? bax?ml? avtomobildir. ??h?r gedi?l?ri v? b?lg?l?r? s?f?rl?r ???n uy?un se?imdir.",
+        "tr": "Skoda Fabia, konforlu, g?venilir ve bak?ml? bir ara?t?r. ?ehir i?i yolculuklar ve ?ehir d??? geziler i?in ideal bir se?imdir.",
+        "en": "Skoda Fabia is a comfortable, dependable, well-maintained car. A practical choice for city drives and trips beyond town."
+      }
+    },
+    {
+      "id": "default-13",
+      "brand": "Volkswagen",
+      "model": "Polo",
+      "year": 2023,
+      "category": "economy",
+      "pricePerDay": 55,
+      "status": "available",
+      "transmission": "Automatic",
+      "fuelType": "Gasoline",
+      "seats": 5,
+      "image": "https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=1400&q=88",
+      "ownerId": "default",
+      "title": {
+        "az": "Volkswagen Polo",
+        "tr": "Volkswagen Polo",
+        "en": "Volkswagen Polo"
+      },
+      "description": {
+        "az": "Volkswagen Polo rahat, etibarl? v? bax?ml? avtomobildir. ??h?r gedi?l?ri v? b?lg?l?r? s?f?rl?r ???n uy?un se?imdir.",
+        "tr": "Volkswagen Polo, konforlu, g?venilir ve bak?ml? bir ara?t?r. ?ehir i?i yolculuklar ve ?ehir d??? geziler i?in ideal bir se?imdir.",
+        "en": "Volkswagen Polo is a comfortable, dependable, well-maintained car. A practical choice for city drives and trips beyond town."
+      }
+    },
+    {
+      "id": "default-14",
+      "brand": "Toyota",
+      "model": "Yaris",
+      "year": 2024,
+      "category": "economy",
+      "pricePerDay": 60,
+      "status": "available",
+      "transmission": "Automatic",
+      "fuelType": "Gasoline",
+      "seats": 5,
+      "image": "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=1400&q=88",
+      "ownerId": "default",
+      "title": {
+        "az": "Toyota Yaris",
+        "tr": "Toyota Yaris",
+        "en": "Toyota Yaris"
+      },
+      "description": {
+        "az": "Toyota Yaris rahat, etibarl? v? bax?ml? avtomobildir. ??h?r gedi?l?ri v? b?lg?l?r? s?f?rl?r ???n uy?un se?imdir.",
+        "tr": "Toyota Yaris, konforlu, g?venilir ve bak?ml? bir ara?t?r. ?ehir i?i yolculuklar ve ?ehir d??? geziler i?in ideal bir se?imdir.",
+        "en": "Toyota Yaris is a comfortable, dependable, well-maintained car. A practical choice for city drives and trips beyond town."
+      }
+    },
+    {
+      "id": "default-15",
+      "brand": "Hyundai",
+      "model": "Getz",
+      "year": 2025,
+      "category": "economy",
+      "pricePerDay": 65,
+      "status": "available",
+      "transmission": "Automatic",
+      "fuelType": "Hybrid",
+      "seats": 5,
+      "image": "https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=1400&q=88",
+      "ownerId": "default",
+      "title": {
+        "az": "Hyundai Getz",
+        "tr": "Hyundai Getz",
+        "en": "Hyundai Getz"
+      },
+      "description": {
+        "az": "Hyundai Getz rahat, etibarl? v? bax?ml? avtomobildir. ??h?r gedi?l?ri v? b?lg?l?r? s?f?rl?r ???n uy?un se?imdir.",
+        "tr": "Hyundai Getz, konforlu, g?venilir ve bak?ml? bir ara?t?r. ?ehir i?i yolculuklar ve ?ehir d??? geziler i?in ideal bir se?imdir.",
+        "en": "Hyundai Getz is a comfortable, dependable, well-maintained car. A practical choice for city drives and trips beyond town."
+      }
+    },
+    {
+      "id": "default-16",
+      "brand": "Kia",
+      "model": "Morning",
+      "year": 2021,
+      "category": "economy",
+      "pricePerDay": 45,
+      "status": "available",
+      "transmission": "Manual",
+      "fuelType": "Gasoline",
+      "seats": 5,
+      "image": "https://images.unsplash.com/photo-1560958089-b8a1929cea89?auto=format&fit=crop&w=1400&q=88",
+      "ownerId": "default",
+      "title": {
+        "az": "Kia Morning",
+        "tr": "Kia Morning",
+        "en": "Kia Morning"
+      },
+      "description": {
+        "az": "Kia Morning rahat, etibarl? v? bax?ml? avtomobildir. ??h?r gedi?l?ri v? b?lg?l?r? s?f?rl?r ???n uy?un se?imdir.",
+        "tr": "Kia Morning, konforlu, g?venilir ve bak?ml? bir ara?t?r. ?ehir i?i yolculuklar ve ?ehir d??? geziler i?in ideal bir se?imdir.",
+        "en": "Kia Morning is a comfortable, dependable, well-maintained car. A practical choice for city drives and trips beyond town."
+      }
+    },
+    {
+      "id": "default-17",
+      "brand": "Renault",
+      "model": "Sandero",
+      "year": 2022,
+      "category": "economy",
+      "pricePerDay": 50,
+      "status": "available",
+      "transmission": "Automatic",
+      "fuelType": "Gasoline",
+      "seats": 5,
+      "image": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=1400&q=88",
+      "ownerId": "default",
+      "title": {
+        "az": "Renault Sandero",
+        "tr": "Renault Sandero",
+        "en": "Renault Sandero"
+      },
+      "description": {
+        "az": "Renault Sandero rahat, etibarl? v? bax?ml? avtomobildir. ??h?r gedi?l?ri v? b?lg?l?r? s?f?rl?r ???n uy?un se?imdir.",
+        "tr": "Renault Sandero, konforlu, g?venilir ve bak?ml? bir ara?t?r. ?ehir i?i yolculuklar ve ?ehir d??? geziler i?in ideal bir se?imdir.",
+        "en": "Renault Sandero is a comfortable, dependable, well-maintained car. A practical choice for city drives and trips beyond town."
+      }
+    },
+    {
+      "id": "default-18",
+      "brand": "Hyundai",
+      "model": "Elantra",
+      "year": 2022,
+      "category": "standard",
+      "pricePerDay": 70,
+      "status": "available",
+      "transmission": "Automatic",
+      "fuelType": "Hybrid",
+      "seats": 5,
+      "image": "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=88",
+      "ownerId": "default",
+      "title": {
+        "az": "Hyundai Elantra",
+        "tr": "Hyundai Elantra",
+        "en": "Hyundai Elantra"
+      },
+      "description": {
+        "az": "Hyundai Elantra rahat, etibarl? v? bax?ml? avtomobildir. ??h?r gedi?l?ri v? b?lg?l?r? s?f?rl?r ???n uy?un se?imdir.",
+        "tr": "Hyundai Elantra, konforlu, g?venilir ve bak?ml? bir ara?t?r. ?ehir i?i yolculuklar ve ?ehir d??? geziler i?in ideal bir se?imdir.",
+        "en": "Hyundai Elantra is a comfortable, dependable, well-maintained car. A practical choice for city drives and trips beyond town."
+      }
+    },
+    {
+      "id": "default-19",
+      "brand": "Kia",
+      "model": "Cerato",
+      "year": 2023,
+      "category": "standard",
+      "pricePerDay": 80,
+      "status": "rented",
+      "transmission": "Automatic",
+      "fuelType": "Gasoline",
+      "seats": 5,
+      "image": "https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=1400&q=88",
+      "ownerId": "default",
+      "title": {
+        "az": "Kia Cerato",
+        "tr": "Kia Cerato",
+        "en": "Kia Cerato"
+      },
+      "description": {
+        "az": "Kia Cerato rahat, etibarl? v? bax?ml? avtomobildir. ??h?r gedi?l?ri v? b?lg?l?r? s?f?rl?r ???n uy?un se?imdir.",
+        "tr": "Kia Cerato, konforlu, g?venilir ve bak?ml? bir ara?t?r. ?ehir i?i yolculuklar ve ?ehir d??? geziler i?in ideal bir se?imdir.",
+        "en": "Kia Cerato is a comfortable, dependable, well-maintained car. A practical choice for city drives and trips beyond town."
+      }
+    },
+    {
+      "id": "default-20",
+      "brand": "Toyota",
+      "model": "Corolla",
+      "year": 2024,
+      "category": "standard",
+      "pricePerDay": 90,
+      "status": "available",
+      "transmission": "Automatic",
+      "fuelType": "Gasoline",
+      "seats": 5,
+      "image": "https://images.unsplash.com/photo-1489824904134-891ab64532f1?auto=format&fit=crop&w=1400&q=88",
+      "ownerId": "default",
+      "title": {
+        "az": "Toyota Corolla",
+        "tr": "Toyota Corolla",
+        "en": "Toyota Corolla"
+      },
+      "description": {
+        "az": "Toyota Corolla rahat, etibarl? v? bax?ml? avtomobildir. ??h?r gedi?l?ri v? b?lg?l?r? s?f?rl?r ???n uy?un se?imdir.",
+        "tr": "Toyota Corolla, konforlu, g?venilir ve bak?ml? bir ara?t?r. ?ehir i?i yolculuklar ve ?ehir d??? geziler i?in ideal bir se?imdir.",
+        "en": "Toyota Corolla is a comfortable, dependable, well-maintained car. A practical choice for city drives and trips beyond town."
+      }
+    },
+    {
+      "id": "default-21",
+      "brand": "Hyundai",
+      "model": "Sonata",
+      "year": 2025,
+      "category": "standard",
+      "pricePerDay": 100,
+      "status": "available",
+      "transmission": "Automatic",
+      "fuelType": "Gasoline",
+      "seats": 5,
+      "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=88",
+      "ownerId": "default",
+      "title": {
+        "az": "Hyundai Sonata",
+        "tr": "Hyundai Sonata",
+        "en": "Hyundai Sonata"
+      },
+      "description": {
+        "az": "Hyundai Sonata rahat, etibarl? v? bax?ml? avtomobildir. ??h?r gedi?l?ri v? b?lg?l?r? s?f?rl?r ???n uy?un se?imdir.",
+        "tr": "Hyundai Sonata, konforlu, g?venilir ve bak?ml? bir ara?t?r. ?ehir i?i yolculuklar ve ?ehir d??? geziler i?in ideal bir se?imdir.",
+        "en": "Hyundai Sonata is a comfortable, dependable, well-maintained car. A practical choice for city drives and trips beyond town."
+      }
+    },
+    {
+      "id": "default-22",
+      "brand": "Kia",
+      "model": "Optima",
+      "year": 2021,
+      "category": "standard",
+      "pricePerDay": 110,
+      "status": "available",
+      "transmission": "Automatic",
+      "fuelType": "Gasoline",
+      "seats": 5,
+      "image": "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=1400&q=88",
+      "ownerId": "default",
+      "title": {
+        "az": "Kia Optima",
+        "tr": "Kia Optima",
+        "en": "Kia Optima"
+      },
+      "description": {
+        "az": "Kia Optima rahat, etibarl? v? bax?ml? avtomobildir. ??h?r gedi?l?ri v? b?lg?l?r? s?f?rl?r ???n uy?un se?imdir.",
+        "tr": "Kia Optima, konforlu, g?venilir ve bak?ml? bir ara?t?r. ?ehir i?i yolculuklar ve ?ehir d??? geziler i?in ideal bir se?imdir.",
+        "en": "Kia Optima is a comfortable, dependable, well-maintained car. A practical choice for city drives and trips beyond town."
+      }
+    },
+    {
+      "id": "default-23",
+      "brand": "Toyota",
+      "model": "Camry",
+      "year": 2022,
+      "category": "standard",
+      "pricePerDay": 120,
+      "status": "available",
+      "transmission": "Automatic",
+      "fuelType": "Gasoline",
+      "seats": 5,
+      "image": "https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=1400&q=88",
+      "ownerId": "default",
+      "title": {
+        "az": "Toyota Camry",
+        "tr": "Toyota Camry",
+        "en": "Toyota Camry"
+      },
+      "description": {
+        "az": "Toyota Camry rahat, etibarl? v? bax?ml? avtomobildir. ??h?r gedi?l?ri v? b?lg?l?r? s?f?rl?r ???n uy?un se?imdir.",
+        "tr": "Toyota Camry, konforlu, g?venilir ve bak?ml? bir ara?t?r. ?ehir i?i yolculuklar ve ?ehir d??? geziler i?in ideal bir se?imdir.",
+        "en": "Toyota Camry is a comfortable, dependable, well-maintained car. A practical choice for city drives and trips beyond town."
+      }
+    },
+    {
+      "id": "default-24",
+      "brand": "Kia",
+      "model": "K5",
+      "year": 2023,
+      "category": "standard",
+      "pricePerDay": 70,
+      "status": "available",
+      "transmission": "Automatic",
+      "fuelType": "Gasoline",
+      "seats": 5,
+      "image": "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=1400&q=88",
+      "ownerId": "default",
+      "title": {
+        "az": "Kia K5",
+        "tr": "Kia K5",
+        "en": "Kia K5"
+      },
+      "description": {
+        "az": "Kia K5 rahat, etibarl? v? bax?ml? avtomobildir. ??h?r gedi?l?ri v? b?lg?l?r? s?f?rl?r ???n uy?un se?imdir.",
+        "tr": "Kia K5, konforlu, g?venilir ve bak?ml? bir ara?t?r. ?ehir i?i yolculuklar ve ?ehir d??? geziler i?in ideal bir se?imdir.",
+        "en": "Kia K5 is a comfortable, dependable, well-maintained car. A practical choice for city drives and trips beyond town."
+      }
+    },
+    {
+      "id": "default-25",
+      "brand": "Hyundai",
+      "model": "Tucson",
+      "year": 2024,
+      "category": "standard",
+      "pricePerDay": 80,
+      "status": "available",
+      "transmission": "Automatic",
+      "fuelType": "Hybrid",
+      "seats": 5,
+      "image": "https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=1400&q=88",
+      "ownerId": "default",
+      "title": {
+        "az": "Hyundai Tucson",
+        "tr": "Hyundai Tucson",
+        "en": "Hyundai Tucson"
+      },
+      "description": {
+        "az": "Hyundai Tucson rahat, etibarl? v? bax?ml? avtomobildir. ??h?r gedi?l?ri v? b?lg?l?r? s?f?rl?r ???n uy?un se?imdir.",
+        "tr": "Hyundai Tucson, konforlu, g?venilir ve bak?ml? bir ara?t?r. ?ehir i?i yolculuklar ve ?ehir d??? geziler i?in ideal bir se?imdir.",
+        "en": "Hyundai Tucson is a comfortable, dependable, well-maintained car. A practical choice for city drives and trips beyond town."
+      }
+    },
+    {
+      "id": "default-26",
+      "brand": "Kia",
+      "model": "Sportage",
+      "year": 2025,
+      "category": "standard",
+      "pricePerDay": 90,
+      "status": "available",
+      "transmission": "Automatic",
+      "fuelType": "Gasoline",
+      "seats": 5,
+      "image": "https://images.unsplash.com/photo-1560958089-b8a1929cea89?auto=format&fit=crop&w=1400&q=88",
+      "ownerId": "default",
+      "title": {
+        "az": "Kia Sportage",
+        "tr": "Kia Sportage",
+        "en": "Kia Sportage"
+      },
+      "description": {
+        "az": "Kia Sportage rahat, etibarl? v? bax?ml? avtomobildir. ??h?r gedi?l?ri v? b?lg?l?r? s?f?rl?r ???n uy?un se?imdir.",
+        "tr": "Kia Sportage, konforlu, g?venilir ve bak?ml? bir ara?t?r. ?ehir i?i yolculuklar ve ?ehir d??? geziler i?in ideal bir se?imdir.",
+        "en": "Kia Sportage is a comfortable, dependable, well-maintained car. A practical choice for city drives and trips beyond town."
+      }
+    },
+    {
+      "id": "default-27",
+      "brand": "Toyota",
+      "model": "RAV4",
+      "year": 2021,
+      "category": "standard",
+      "pricePerDay": 100,
+      "status": "available",
+      "transmission": "Automatic",
+      "fuelType": "Gasoline",
+      "seats": 5,
+      "image": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=1400&q=88",
+      "ownerId": "default",
+      "title": {
+        "az": "Toyota RAV4",
+        "tr": "Toyota RAV4",
+        "en": "Toyota RAV4"
+      },
+      "description": {
+        "az": "Toyota RAV4 rahat, etibarl? v? bax?ml? avtomobildir. ??h?r gedi?l?ri v? b?lg?l?r? s?f?rl?r ???n uy?un se?imdir.",
+        "tr": "Toyota RAV4, konforlu, g?venilir ve bak?ml? bir ara?t?r. ?ehir i?i yolculuklar ve ?ehir d??? geziler i?in ideal bir se?imdir.",
+        "en": "Toyota RAV4 is a comfortable, dependable, well-maintained car. A practical choice for city drives and trips beyond town."
+      }
+    },
+    {
+      "id": "default-28",
+      "brand": "Chevrolet",
+      "model": "Malibu",
+      "year": 2022,
+      "category": "standard",
+      "pricePerDay": 110,
+      "status": "available",
+      "transmission": "Automatic",
+      "fuelType": "Gasoline",
+      "seats": 5,
+      "image": "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=88",
+      "ownerId": "default",
+      "title": {
+        "az": "Chevrolet Malibu",
+        "tr": "Chevrolet Malibu",
+        "en": "Chevrolet Malibu"
+      },
+      "description": {
+        "az": "Chevrolet Malibu rahat, etibarl? v? bax?ml? avtomobildir. ??h?r gedi?l?ri v? b?lg?l?r? s?f?rl?r ???n uy?un se?imdir.",
+        "tr": "Chevrolet Malibu, konforlu, g?venilir ve bak?ml? bir ara?t?r. ?ehir i?i yolculuklar ve ?ehir d??? geziler i?in ideal bir se?imdir.",
+        "en": "Chevrolet Malibu is a comfortable, dependable, well-maintained car. A practical choice for city drives and trips beyond town."
+      }
+    },
+    {
+      "id": "default-29",
+      "brand": "Honda",
+      "model": "Civic",
+      "year": 2023,
+      "category": "standard",
+      "pricePerDay": 120,
+      "status": "available",
+      "transmission": "Automatic",
+      "fuelType": "Gasoline",
+      "seats": 5,
+      "image": "https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=1400&q=88",
+      "ownerId": "default",
+      "title": {
+        "az": "Honda Civic",
+        "tr": "Honda Civic",
+        "en": "Honda Civic"
+      },
+      "description": {
+        "az": "Honda Civic rahat, etibarl? v? bax?ml? avtomobildir. ??h?r gedi?l?ri v? b?lg?l?r? s?f?rl?r ???n uy?un se?imdir.",
+        "tr": "Honda Civic, konforlu, g?venilir ve bak?ml? bir ara?t?r. ?ehir i?i yolculuklar ve ?ehir d??? geziler i?in ideal bir se?imdir.",
+        "en": "Honda Civic is a comfortable, dependable, well-maintained car. A practical choice for city drives and trips beyond town."
+      }
+    },
+    {
+      "id": "default-30",
+      "brand": "Honda",
+      "model": "Accord",
+      "year": 2024,
+      "category": "standard",
+      "pricePerDay": 70,
+      "status": "available",
+      "transmission": "Automatic",
+      "fuelType": "Gasoline",
+      "seats": 5,
+      "image": "https://images.unsplash.com/photo-1489824904134-891ab64532f1?auto=format&fit=crop&w=1400&q=88",
+      "ownerId": "default",
+      "title": {
+        "az": "Honda Accord",
+        "tr": "Honda Accord",
+        "en": "Honda Accord"
+      },
+      "description": {
+        "az": "Honda Accord rahat, etibarl? v? bax?ml? avtomobildir. ??h?r gedi?l?ri v? b?lg?l?r? s?f?rl?r ???n uy?un se?imdir.",
+        "tr": "Honda Accord, konforlu, g?venilir ve bak?ml? bir ara?t?r. ?ehir i?i yolculuklar ve ?ehir d??? geziler i?in ideal bir se?imdir.",
+        "en": "Honda Accord is a comfortable, dependable, well-maintained car. A practical choice for city drives and trips beyond town."
+      }
+    },
+    {
+      "id": "default-31",
+      "brand": "Mazda",
+      "model": "6",
+      "year": 2025,
+      "category": "standard",
+      "pricePerDay": 80,
+      "status": "available",
+      "transmission": "Automatic",
+      "fuelType": "Gasoline",
+      "seats": 5,
+      "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=88",
+      "ownerId": "default",
+      "title": {
+        "az": "Mazda 6",
+        "tr": "Mazda 6",
+        "en": "Mazda 6"
+      },
+      "description": {
+        "az": "Mazda 6 rahat, etibarl? v? bax?ml? avtomobildir. ??h?r gedi?l?ri v? b?lg?l?r? s?f?rl?r ???n uy?un se?imdir.",
+        "tr": "Mazda 6, konforlu, g?venilir ve bak?ml? bir ara?t?r. ?ehir i?i yolculuklar ve ?ehir d??? geziler i?in ideal bir se?imdir.",
+        "en": "Mazda 6 is a comfortable, dependable, well-maintained car. A practical choice for city drives and trips beyond town."
+      }
+    },
+    {
+      "id": "default-32",
+      "brand": "Volkswagen",
+      "model": "Passat",
+      "year": 2021,
+      "category": "standard",
+      "pricePerDay": 90,
+      "status": "rented",
+      "transmission": "Automatic",
+      "fuelType": "Hybrid",
+      "seats": 5,
+      "image": "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=1400&q=88",
+      "ownerId": "default",
+      "title": {
+        "az": "Volkswagen Passat",
+        "tr": "Volkswagen Passat",
+        "en": "Volkswagen Passat"
+      },
+      "description": {
+        "az": "Volkswagen Passat rahat, etibarl? v? bax?ml? avtomobildir. ??h?r gedi?l?ri v? b?lg?l?r? s?f?rl?r ???n uy?un se?imdir.",
+        "tr": "Volkswagen Passat, konforlu, g?venilir ve bak?ml? bir ara?t?r. ?ehir i?i yolculuklar ve ?ehir d??? geziler i?in ideal bir se?imdir.",
+        "en": "Volkswagen Passat is a comfortable, dependable, well-maintained car. A practical choice for city drives and trips beyond town."
+      }
+    },
+    {
+      "id": "default-33",
+      "brand": "Nissan",
+      "model": "X-Trail",
+      "year": 2022,
+      "category": "standard",
+      "pricePerDay": 100,
+      "status": "available",
+      "transmission": "Automatic",
+      "fuelType": "Gasoline",
+      "seats": 5,
+      "image": "https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=1400&q=88",
+      "ownerId": "default",
+      "title": {
+        "az": "Nissan X-Trail",
+        "tr": "Nissan X-Trail",
+        "en": "Nissan X-Trail"
+      },
+      "description": {
+        "az": "Nissan X-Trail rahat, etibarl? v? bax?ml? avtomobildir. ??h?r gedi?l?ri v? b?lg?l?r? s?f?rl?r ???n uy?un se?imdir.",
+        "tr": "Nissan X-Trail, konforlu, g?venilir ve bak?ml? bir ara?t?r. ?ehir i?i yolculuklar ve ?ehir d??? geziler i?in ideal bir se?imdir.",
+        "en": "Nissan X-Trail is a comfortable, dependable, well-maintained car. A practical choice for city drives and trips beyond town."
+      }
+    },
+    {
+      "id": "default-34",
+      "brand": "Skoda",
+      "model": "Octavia",
+      "year": 2023,
+      "category": "standard",
+      "pricePerDay": 110,
+      "status": "available",
+      "transmission": "Automatic",
+      "fuelType": "Gasoline",
+      "seats": 5,
+      "image": "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=1400&q=88",
+      "ownerId": "default",
+      "title": {
+        "az": "Skoda Octavia",
+        "tr": "Skoda Octavia",
+        "en": "Skoda Octavia"
+      },
+      "description": {
+        "az": "Skoda Octavia rahat, etibarl? v? bax?ml? avtomobildir. ??h?r gedi?l?ri v? b?lg?l?r? s?f?rl?r ???n uy?un se?imdir.",
+        "tr": "Skoda Octavia, konforlu, g?venilir ve bak?ml? bir ara?t?r. ?ehir i?i yolculuklar ve ?ehir d??? geziler i?in ideal bir se?imdir.",
+        "en": "Skoda Octavia is a comfortable, dependable, well-maintained car. A practical choice for city drives and trips beyond town."
+      }
+    },
+    {
+      "id": "default-35",
+      "brand": "Mercedes-Benz",
+      "model": "E-Class",
+      "year": 2023,
+      "category": "luxury",
+      "pricePerDay": 150,
+      "status": "available",
+      "transmission": "Automatic",
+      "fuelType": "Hybrid",
+      "seats": 5,
+      "image": "https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=1400&q=88",
+      "ownerId": "default",
+      "title": {
+        "az": "Mercedes-Benz E-Class",
+        "tr": "Mercedes-Benz E-Class",
+        "en": "Mercedes-Benz E-Class"
+      },
+      "description": {
+        "az": "Mercedes-Benz E-Class rahat, etibarl? v? bax?ml? avtomobildir. ??h?r gedi?l?ri v? b?lg?l?r? s?f?rl?r ???n uy?un se?imdir.",
+        "tr": "Mercedes-Benz E-Class, konforlu, g?venilir ve bak?ml? bir ara?t?r. ?ehir i?i yolculuklar ve ?ehir d??? geziler i?in ideal bir se?imdir.",
+        "en": "Mercedes-Benz E-Class is a comfortable, dependable, well-maintained car. A practical choice for city drives and trips beyond town."
+      }
+    },
+    {
+      "id": "default-36",
+      "brand": "Mercedes-Benz",
+      "model": "S-Class",
+      "year": 2024,
+      "category": "luxury",
+      "pricePerDay": 187,
+      "status": "available",
+      "transmission": "Automatic",
+      "fuelType": "Gasoline",
+      "seats": 5,
+      "image": "https://images.unsplash.com/photo-1560958089-b8a1929cea89?auto=format&fit=crop&w=1400&q=88",
+      "ownerId": "default",
+      "title": {
+        "az": "Mercedes-Benz S-Class",
+        "tr": "Mercedes-Benz S-Class",
+        "en": "Mercedes-Benz S-Class"
+      },
+      "description": {
+        "az": "Mercedes-Benz S-Class rahat, etibarl? v? bax?ml? avtomobildir. ??h?r gedi?l?ri v? b?lg?l?r? s?f?rl?r ???n uy?un se?imdir.",
+        "tr": "Mercedes-Benz S-Class, konforlu, g?venilir ve bak?ml? bir ara?t?r. ?ehir i?i yolculuklar ve ?ehir d??? geziler i?in ideal bir se?imdir.",
+        "en": "Mercedes-Benz S-Class is a comfortable, dependable, well-maintained car. A practical choice for city drives and trips beyond town."
+      }
+    },
+    {
+      "id": "default-37",
+      "brand": "Mercedes-Benz",
+      "model": "G-Class",
+      "year": 2025,
+      "category": "luxury",
+      "pricePerDay": 224,
+      "status": "available",
+      "transmission": "Automatic",
+      "fuelType": "Gasoline",
+      "seats": 5,
+      "image": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=1400&q=88",
+      "ownerId": "default",
+      "title": {
+        "az": "Mercedes-Benz G-Class",
+        "tr": "Mercedes-Benz G-Class",
+        "en": "Mercedes-Benz G-Class"
+      },
+      "description": {
+        "az": "Mercedes-Benz G-Class rahat, etibarl? v? bax?ml? avtomobildir. ??h?r gedi?l?ri v? b?lg?l?r? s?f?rl?r ???n uy?un se?imdir.",
+        "tr": "Mercedes-Benz G-Class, konforlu, g?venilir ve bak?ml? bir ara?t?r. ?ehir i?i yolculuklar ve ?ehir d??? geziler i?in ideal bir se?imdir.",
+        "en": "Mercedes-Benz G-Class is a comfortable, dependable, well-maintained car. A practical choice for city drives and trips beyond town."
+      }
+    },
+    {
+      "id": "default-38",
+      "brand": "Mercedes-Benz",
+      "model": "GLE",
+      "year": 2021,
+      "category": "luxury",
+      "pricePerDay": 261,
+      "status": "available",
+      "transmission": "Automatic",
+      "fuelType": "Diesel",
+      "seats": 5,
+      "image": "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=88",
+      "ownerId": "default",
+      "title": {
+        "az": "Mercedes-Benz GLE",
+        "tr": "Mercedes-Benz GLE",
+        "en": "Mercedes-Benz GLE"
+      },
+      "description": {
+        "az": "Mercedes-Benz GLE rahat, etibarl? v? bax?ml? avtomobildir. ??h?r gedi?l?ri v? b?lg?l?r? s?f?rl?r ???n uy?un se?imdir.",
+        "tr": "Mercedes-Benz GLE, konforlu, g?venilir ve bak?ml? bir ara?t?r. ?ehir i?i yolculuklar ve ?ehir d??? geziler i?in ideal bir se?imdir.",
+        "en": "Mercedes-Benz GLE is a comfortable, dependable, well-maintained car. A practical choice for city drives and trips beyond town."
+      }
+    },
+    {
+      "id": "default-39",
+      "brand": "Mercedes-Benz",
+      "model": "GLS",
+      "year": 2022,
+      "category": "luxury",
+      "pricePerDay": 298,
+      "status": "available",
+      "transmission": "Automatic",
+      "fuelType": "Gasoline",
+      "seats": 7,
+      "image": "https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=1400&q=88",
+      "ownerId": "default",
+      "title": {
+        "az": "Mercedes-Benz GLS",
+        "tr": "Mercedes-Benz GLS",
+        "en": "Mercedes-Benz GLS"
+      },
+      "description": {
+        "az": "Mercedes-Benz GLS rahat, etibarl? v? bax?ml? avtomobildir. ??h?r gedi?l?ri v? b?lg?l?r? s?f?rl?r ???n uy?un se?imdir.",
+        "tr": "Mercedes-Benz GLS, konforlu, g?venilir ve bak?ml? bir ara?t?r. ?ehir i?i yolculuklar ve ?ehir d??? geziler i?in ideal bir se?imdir.",
+        "en": "Mercedes-Benz GLS is a comfortable, dependable, well-maintained car. A practical choice for city drives and trips beyond town."
+      }
+    },
+    {
+      "id": "default-40",
+      "brand": "BMW",
+      "model": "5 Series",
+      "year": 2023,
+      "category": "luxury",
+      "pricePerDay": 335,
+      "status": "available",
+      "transmission": "Automatic",
+      "fuelType": "Gasoline",
+      "seats": 5,
+      "image": "https://images.unsplash.com/photo-1489824904134-891ab64532f1?auto=format&fit=crop&w=1400&q=88",
+      "ownerId": "default",
+      "title": {
+        "az": "BMW 5 Series",
+        "tr": "BMW 5 Series",
+        "en": "BMW 5 Series"
+      },
+      "description": {
+        "az": "BMW 5 Series rahat, etibarl? v? bax?ml? avtomobildir. ??h?r gedi?l?ri v? b?lg?l?r? s?f?rl?r ???n uy?un se?imdir.",
+        "tr": "BMW 5 Series, konforlu, g?venilir ve bak?ml? bir ara?t?r. ?ehir i?i yolculuklar ve ?ehir d??? geziler i?in ideal bir se?imdir.",
+        "en": "BMW 5 Series is a comfortable, dependable, well-maintained car. A practical choice for city drives and trips beyond town."
+      }
+    },
+    {
+      "id": "default-41",
+      "brand": "BMW",
+      "model": "7 Series",
+      "year": 2024,
+      "category": "luxury",
+      "pricePerDay": 372,
+      "status": "available",
+      "transmission": "Automatic",
+      "fuelType": "Diesel",
+      "seats": 5,
+      "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=88",
+      "ownerId": "default",
+      "title": {
+        "az": "BMW 7 Series",
+        "tr": "BMW 7 Series",
+        "en": "BMW 7 Series"
+      },
+      "description": {
+        "az": "BMW 7 Series rahat, etibarl? v? bax?ml? avtomobildir. ??h?r gedi?l?ri v? b?lg?l?r? s?f?rl?r ???n uy?un se?imdir.",
+        "tr": "BMW 7 Series, konforlu, g?venilir ve bak?ml? bir ara?t?r. ?ehir i?i yolculuklar ve ?ehir d??? geziler i?in ideal bir se?imdir.",
+        "en": "BMW 7 Series is a comfortable, dependable, well-maintained car. A practical choice for city drives and trips beyond town."
+      }
+    },
+    {
+      "id": "default-42",
+      "brand": "BMW",
+      "model": "X5",
+      "year": 2025,
+      "category": "luxury",
+      "pricePerDay": 409,
+      "status": "available",
+      "transmission": "Automatic",
+      "fuelType": "Hybrid",
+      "seats": 5,
+      "image": "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=1400&q=88",
+      "ownerId": "default",
+      "title": {
+        "az": "BMW X5",
+        "tr": "BMW X5",
+        "en": "BMW X5"
+      },
+      "description": {
+        "az": "BMW X5 rahat, etibarl? v? bax?ml? avtomobildir. ??h?r gedi?l?ri v? b?lg?l?r? s?f?rl?r ???n uy?un se?imdir.",
+        "tr": "BMW X5, konforlu, g?venilir ve bak?ml? bir ara?t?r. ?ehir i?i yolculuklar ve ?ehir d??? geziler i?in ideal bir se?imdir.",
+        "en": "BMW X5 is a comfortable, dependable, well-maintained car. A practical choice for city drives and trips beyond town."
+      }
+    },
+    {
+      "id": "default-43",
+      "brand": "BMW",
+      "model": "X6",
+      "year": 2021,
+      "category": "luxury",
+      "pricePerDay": 446,
+      "status": "available",
+      "transmission": "Automatic",
+      "fuelType": "Gasoline",
+      "seats": 5,
+      "image": "https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=1400&q=88",
+      "ownerId": "default",
+      "title": {
+        "az": "BMW X6",
+        "tr": "BMW X6",
+        "en": "BMW X6"
+      },
+      "description": {
+        "az": "BMW X6 rahat, etibarl? v? bax?ml? avtomobildir. ??h?r gedi?l?ri v? b?lg?l?r? s?f?rl?r ???n uy?un se?imdir.",
+        "tr": "BMW X6, konforlu, g?venilir ve bak?ml? bir ara?t?r. ?ehir i?i yolculuklar ve ?ehir d??? geziler i?in ideal bir se?imdir.",
+        "en": "BMW X6 is a comfortable, dependable, well-maintained car. A practical choice for city drives and trips beyond town."
+      }
+    },
+    {
+      "id": "default-44",
+      "brand": "BMW",
+      "model": "X7",
+      "year": 2022,
+      "category": "luxury",
+      "pricePerDay": 483,
+      "status": "available",
+      "transmission": "Automatic",
+      "fuelType": "Diesel",
+      "seats": 7,
+      "image": "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=1400&q=88",
+      "ownerId": "default",
+      "title": {
+        "az": "BMW X7",
+        "tr": "BMW X7",
+        "en": "BMW X7"
+      },
+      "description": {
+        "az": "BMW X7 rahat, etibarl? v? bax?ml? avtomobildir. ??h?r gedi?l?ri v? b?lg?l?r? s?f?rl?r ???n uy?un se?imdir.",
+        "tr": "BMW X7, konforlu, g?venilir ve bak?ml? bir ara?t?r. ?ehir i?i yolculuklar ve ?ehir d??? geziler i?in ideal bir se?imdir.",
+        "en": "BMW X7 is a comfortable, dependable, well-maintained car. A practical choice for city drives and trips beyond town."
+      }
+    },
+    {
+      "id": "default-45",
+      "brand": "Lexus",
+      "model": "ES",
+      "year": 2023,
+      "category": "luxury",
+      "pricePerDay": 169,
+      "status": "rented",
+      "transmission": "Automatic",
+      "fuelType": "Gasoline",
+      "seats": 5,
+      "image": "https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=1400&q=88",
+      "ownerId": "default",
+      "title": {
+        "az": "Lexus ES",
+        "tr": "Lexus ES",
+        "en": "Lexus ES"
+      },
+      "description": {
+        "az": "Lexus ES rahat, etibarl? v? bax?ml? avtomobildir. ??h?r gedi?l?ri v? b?lg?l?r? s?f?rl?r ???n uy?un se?imdir.",
+        "tr": "Lexus ES, konforlu, g?venilir ve bak?ml? bir ara?t?r. ?ehir i?i yolculuklar ve ?ehir d??? geziler i?in ideal bir se?imdir.",
+        "en": "Lexus ES is a comfortable, dependable, well-maintained car. A practical choice for city drives and trips beyond town."
+      }
+    },
+    {
+      "id": "default-46",
+      "brand": "Lexus",
+      "model": "LX 570 / LX 600",
+      "year": 2024,
+      "category": "luxury",
+      "pricePerDay": 206,
+      "status": "available",
+      "transmission": "Automatic",
+      "fuelType": "Gasoline",
+      "seats": 5,
+      "image": "https://images.unsplash.com/photo-1560958089-b8a1929cea89?auto=format&fit=crop&w=1400&q=88",
+      "ownerId": "default",
+      "title": {
+        "az": "Lexus LX 570 / LX 600",
+        "tr": "Lexus LX 570 / LX 600",
+        "en": "Lexus LX 570 / LX 600"
+      },
+      "description": {
+        "az": "Lexus LX 570 / LX 600 rahat, etibarl? v? bax?ml? avtomobildir. ??h?r gedi?l?ri v? b?lg?l?r? s?f?rl?r ???n uy?un se?imdir.",
+        "tr": "Lexus LX 570 / LX 600, konforlu, g?venilir ve bak?ml? bir ara?t?r. ?ehir i?i yolculuklar ve ?ehir d??? geziler i?in ideal bir se?imdir.",
+        "en": "Lexus LX 570 / LX 600 is a comfortable, dependable, well-maintained car. A practical choice for city drives and trips beyond town."
+      }
+    },
+    {
+      "id": "default-47",
+      "brand": "Range Rover",
+      "model": "Vogue",
+      "year": 2025,
+      "category": "luxury",
+      "pricePerDay": 243,
+      "status": "available",
+      "transmission": "Automatic",
+      "fuelType": "Diesel",
+      "seats": 5,
+      "image": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=1400&q=88",
+      "ownerId": "default",
+      "title": {
+        "az": "Range Rover Vogue",
+        "tr": "Range Rover Vogue",
+        "en": "Range Rover Vogue"
+      },
+      "description": {
+        "az": "Range Rover Vogue rahat, etibarl? v? bax?ml? avtomobildir. ??h?r gedi?l?ri v? b?lg?l?r? s?f?rl?r ???n uy?un se?imdir.",
+        "tr": "Range Rover Vogue, konforlu, g?venilir ve bak?ml? bir ara?t?r. ?ehir i?i yolculuklar ve ?ehir d??? geziler i?in ideal bir se?imdir.",
+        "en": "Range Rover Vogue is a comfortable, dependable, well-maintained car. A practical choice for city drives and trips beyond town."
+      }
+    },
+    {
+      "id": "default-48",
+      "brand": "Range Rover",
+      "model": "Sport",
+      "year": 2021,
+      "category": "luxury",
+      "pricePerDay": 280,
+      "status": "available",
+      "transmission": "Automatic",
+      "fuelType": "Gasoline",
+      "seats": 5,
+      "image": "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=88",
+      "ownerId": "default",
+      "title": {
+        "az": "Range Rover Sport",
+        "tr": "Range Rover Sport",
+        "en": "Range Rover Sport"
+      },
+      "description": {
+        "az": "Range Rover Sport rahat, etibarl? v? bax?ml? avtomobildir. ??h?r gedi?l?ri v? b?lg?l?r? s?f?rl?r ???n uy?un se?imdir.",
+        "tr": "Range Rover Sport, konforlu, g?venilir ve bak?ml? bir ara?t?r. ?ehir i?i yolculuklar ve ?ehir d??? geziler i?in ideal bir se?imdir.",
+        "en": "Range Rover Sport is a comfortable, dependable, well-maintained car. A practical choice for city drives and trips beyond town."
+      }
+    },
+    {
+      "id": "default-49",
+      "brand": "Porsche",
+      "model": "Cayenne",
+      "year": 2022,
+      "category": "luxury",
+      "pricePerDay": 317,
+      "status": "available",
+      "transmission": "Automatic",
+      "fuelType": "Hybrid",
+      "seats": 5,
+      "image": "https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=1400&q=88",
+      "ownerId": "default",
+      "title": {
+        "az": "Porsche Cayenne",
+        "tr": "Porsche Cayenne",
+        "en": "Porsche Cayenne"
+      },
+      "description": {
+        "az": "Porsche Cayenne rahat, etibarl? v? bax?ml? avtomobildir. ??h?r gedi?l?ri v? b?lg?l?r? s?f?rl?r ???n uy?un se?imdir.",
+        "tr": "Porsche Cayenne, konforlu, g?venilir ve bak?ml? bir ara?t?r. ?ehir i?i yolculuklar ve ?ehir d??? geziler i?in ideal bir se?imdir.",
+        "en": "Porsche Cayenne is a comfortable, dependable, well-maintained car. A practical choice for city drives and trips beyond town."
+      }
+    },
+    {
+      "id": "default-50",
+      "brand": "Toyota",
+      "model": "Land Cruiser 300",
+      "year": 2023,
+      "category": "luxury",
+      "pricePerDay": 354,
+      "status": "available",
+      "transmission": "Automatic",
+      "fuelType": "Diesel",
+      "seats": 7,
+      "image": "https://images.unsplash.com/photo-1489824904134-891ab64532f1?auto=format&fit=crop&w=1400&q=88",
+      "ownerId": "default",
+      "title": {
+        "az": "Toyota Land Cruiser 300",
+        "tr": "Toyota Land Cruiser 300",
+        "en": "Toyota Land Cruiser 300"
+      },
+      "description": {
+        "az": "Toyota Land Cruiser 300 rahat, etibarl? v? bax?ml? avtomobildir. ??h?r gedi?l?ri v? b?lg?l?r? s?f?rl?r ???n uy?un se?imdir.",
+        "tr": "Toyota Land Cruiser 300, konforlu, g?venilir ve bak?ml? bir ara?t?r. ?ehir i?i yolculuklar ve ?ehir d??? geziler i?in ideal bir se?imdir.",
+        "en": "Toyota Land Cruiser 300 is a comfortable, dependable, well-maintained car. A practical choice for city drives and trips beyond town."
+      }
+    }
+  ]
+}
